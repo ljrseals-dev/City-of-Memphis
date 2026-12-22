@@ -46,6 +46,10 @@ Original application source code in this repository is licensed under the MIT Li
 
 Third-party map data, imagery, fonts, audio, models, and other assets are **not automatically relicensed** by this repository's MIT license. Each source must be reviewed and attributed under its own terms. Keep source metadata and license records with imported assets. Generated ride recordings may include third-party materials and must not be labelled MIT by default.
 
+## Geographic engine foundation
+
+The MEMPHIS-03 geographic foundation and its current limitations are documented in [docs/MEMPHIS-03-GEOGRAPHIC-ENGINE.md](docs/MEMPHIS-03-GEOGRAPHIC-ENGINE.md). No third-party GIS dataset is bundled; source licensing and datum-control-point validation remain gates before real-world geometry is enabled.
+
 ## Planned work
 
 1. Verified Memphis GIS/OSM data ingestion with source, timestamp, coordinate reference system, attribution, and per-layer license metadata.
