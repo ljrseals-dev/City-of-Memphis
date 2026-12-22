@@ -1,0 +1,238 @@
+{
+  "schema_version": "1.0.0",
+  "policy_version": "MEMPHIS-GOV-01",
+  "datasets": [
+    {
+      "dataset_id": "memphis-streets-city-common-services-17",
+      "dataset_name": "City street centerlines (Common Services layer 17)",
+      "category": "streets",
+      "provider": "City of Memphis GIS (candidate; ownership unverified)",
+      "source_url": "https://maps.memphistn.gov/mapping/rest/services/Basemaps/Common_Services_PROD/MapServer/17",
+      "service_url": "https://maps.memphistn.gov/mapping/rest/services/Basemaps/Common_Services_PROD/MapServer/17",
+      "upstream_sources": [
+        {
+          "provider": "UNKNOWN",
+          "verified": false,
+          "notes": "Upstream contributors and agreements not established."
+        }
+      ],
+      "ownership": {
+        "owner": "UNKNOWN",
+        "basis": "UNKNOWN",
+        "verified": false
+      },
+      "license_name": "UNKNOWN",
+      "license_url": null,
+      "license_evidence": [
+        "https://data.memphistn.gov/",
+        "https://opendatapolicyhub.sunlightfoundation.com/collection/memphis-tn-2018-02-01/"
+      ],
+      "attribution_required": "UNKNOWN",
+      "attribution_text": null,
+      "permissions": {
+        "remote_visualization": "UNKNOWN",
+        "local_download": "UNKNOWN",
+        "offline_caching": "UNKNOWN",
+        "modification": "UNKNOWN",
+        "derivative_generation": "UNKNOWN",
+        "redistribution": "PROHIBITED",
+        "public_distribution": "PROHIBITED",
+        "commercial_distribution": "PROHIBITED",
+        "commercial_use": "UNKNOWN",
+        "derivative_use": "UNKNOWN"
+      },
+      "review_status": "PROVENANCE_PENDING",
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence_hash": null,
+      "evidence_captured_at": null,
+      "evidence_expires_at": null,
+      "notes": "Blank copyright metadata is not a license."
+    },
+    {
+      "dataset_id": "memphis-rivers-city-common-services-24",
+      "dataset_name": "Mississippi River polygon (Common Services layer 24)",
+      "category": "rivers",
+      "provider": "City of Memphis GIS (candidate; upstream rights unresolved)",
+      "source_url": "https://maps.memphistn.gov/mapping/rest/services/Basemaps/Common_Services_PROD/MapServer/24",
+      "service_url": "https://maps.memphistn.gov/mapping/rest/services/Basemaps/Common_Services_PROD/MapServer/24",
+      "upstream_sources": [
+        {
+          "provider": "David Walker / EnSafe (named in service description)",
+          "verified": false,
+          "notes": "Historic USGS quadrangle source and permissions not established."
+        }
+      ],
+      "ownership": {
+        "owner": "UNKNOWN",
+        "basis": "UNKNOWN",
+        "verified": false
+      },
+      "license_name": "UNKNOWN",
+      "license_url": null,
+      "license_evidence": [
+        "https://data.memphistn.gov/",
+        "https://opendatapolicyhub.sunlightfoundation.com/collection/memphis-tn-2018-02-01/"
+      ],
+      "attribution_required": "UNKNOWN",
+      "attribution_text": null,
+      "permissions": {
+        "remote_visualization": "UNKNOWN",
+        "local_download": "UNKNOWN",
+        "offline_caching": "UNKNOWN",
+        "modification": "UNKNOWN",
+        "derivative_generation": "UNKNOWN",
+        "redistribution": "PROHIBITED",
+        "public_distribution": "PROHIBITED",
+        "commercial_distribution": "PROHIBITED",
+        "commercial_use": "UNKNOWN",
+        "derivative_use": "UNKNOWN"
+      },
+      "review_status": "PROVENANCE_PENDING",
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence_hash": null,
+      "evidence_captured_at": null,
+      "evidence_expires_at": null
+    },
+    {
+      "dataset_id": "memphis-buildings-city-common-services-28",
+      "dataset_name": "Building footprints (Common Services layer 28)",
+      "category": "buildings",
+      "provider": "City of Memphis GIS (candidate; contractor provenance unresolved)",
+      "source_url": "https://maps.memphistn.gov/mapping/rest/services/Basemaps/Common_Services_PROD/MapServer/28",
+      "service_url": "https://maps.memphistn.gov/mapping/rest/services/Basemaps/Common_Services_PROD/MapServer/28",
+      "upstream_sources": [
+        {
+          "provider": "Woolpert / USGS contract references (rights unverified)",
+          "verified": false,
+          "notes": "Obtain contract/task order and deliverable rights."
+        }
+      ],
+      "ownership": {
+        "owner": "UNKNOWN",
+        "basis": "UNKNOWN",
+        "verified": false
+      },
+      "license_name": "UNKNOWN",
+      "license_url": null,
+      "license_evidence": [
+        "https://data.memphistn.gov/",
+        "https://opendatapolicyhub.sunlightfoundation.com/collection/memphis-tn-2018-02-01/"
+      ],
+      "attribution_required": "UNKNOWN",
+      "attribution_text": null,
+      "permissions": {
+        "remote_visualization": "UNKNOWN",
+        "local_download": "UNKNOWN",
+        "offline_caching": "UNKNOWN",
+        "modification": "UNKNOWN",
+        "derivative_generation": "UNKNOWN",
+        "redistribution": "PROHIBITED",
+        "public_distribution": "PROHIBITED",
+        "commercial_distribution": "PROHIBITED",
+        "commercial_use": "UNKNOWN",
+        "derivative_use": "UNKNOWN"
+      },
+      "review_status": "PROVENANCE_PENDING",
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence_hash": null,
+      "evidence_captured_at": null,
+      "evidence_expires_at": null
+    },
+    {
+      "dataset_id": "memphis-parks-city-common-services-32",
+      "dataset_name": "Parks and open space polygons (Common Services layer 32)",
+      "category": "parks",
+      "provider": "City of Memphis GIS (candidate; source chain unresolved)",
+      "source_url": "https://maps.memphistn.gov/mapping/rest/services/Basemaps/Common_Services_PROD/MapServer/32",
+      "service_url": "https://maps.memphistn.gov/mapping/rest/services/Basemaps/Common_Services_PROD/MapServer/32",
+      "upstream_sources": [
+        {
+          "provider": "UNKNOWN; multiple jurisdictions in layer",
+          "verified": false,
+          "notes": "Park classification does not prove ownership or source rights."
+        }
+      ],
+      "ownership": {
+        "owner": "UNKNOWN",
+        "basis": "UNKNOWN",
+        "verified": false
+      },
+      "license_name": "UNKNOWN",
+      "license_url": null,
+      "license_evidence": [
+        "https://data.memphistn.gov/",
+        "https://opendatapolicyhub.sunlightfoundation.com/collection/memphis-tn-2018-02-01/"
+      ],
+      "attribution_required": "UNKNOWN",
+      "attribution_text": null,
+      "permissions": {
+        "remote_visualization": "UNKNOWN",
+        "local_download": "UNKNOWN",
+        "offline_caching": "UNKNOWN",
+        "modification": "UNKNOWN",
+        "derivative_generation": "UNKNOWN",
+        "redistribution": "PROHIBITED",
+        "public_distribution": "PROHIBITED",
+        "commercial_distribution": "PROHIBITED",
+        "commercial_use": "UNKNOWN",
+        "derivative_use": "UNKNOWN"
+      },
+      "review_status": "PROVENANCE_PENDING",
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence_hash": null,
+      "evidence_captured_at": null,
+      "evidence_expires_at": null
+    },
+    {
+      "dataset_id": "memphis-bicycle-facilities-city-feature-0",
+      "dataset_name": "Existing and programmed bicycle facilities (FeatureServer layer 0)",
+      "category": "bicycle_infrastructure",
+      "provider": "City of Memphis Data Hub (candidate; rights unverified)",
+      "source_url": "https://services2.arcgis.com/saWmpKJIUAjyyNVc/arcgis/rest/services/Bike_Facilities_Existing_and_Programmed/FeatureServer/0",
+      "service_url": "https://services2.arcgis.com/saWmpKJIUAjyyNVc/arcgis/rest/services/Bike_Facilities_Existing_and_Programmed/FeatureServer/0",
+      "upstream_sources": [
+        {
+          "provider": "UNKNOWN",
+          "verified": false,
+          "notes": "Source lineage and complete field dictionary not established."
+        }
+      ],
+      "ownership": {
+        "owner": "UNKNOWN",
+        "basis": "UNKNOWN",
+        "verified": false
+      },
+      "license_name": "UNKNOWN",
+      "license_url": null,
+      "license_evidence": [
+        "https://data.memphistn.gov/",
+        "https://opendatapolicyhub.sunlightfoundation.com/collection/memphis-tn-2018-02-01/"
+      ],
+      "attribution_required": "UNKNOWN",
+      "attribution_text": null,
+      "permissions": {
+        "remote_visualization": "UNKNOWN",
+        "local_download": "UNKNOWN",
+        "offline_caching": "UNKNOWN",
+        "modification": "UNKNOWN",
+        "derivative_generation": "UNKNOWN",
+        "redistribution": "PROHIBITED",
+        "public_distribution": "PROHIBITED",
+        "commercial_distribution": "PROHIBITED",
+        "commercial_use": "UNKNOWN",
+        "derivative_use": "UNKNOWN"
+      },
+      "review_status": "PROVENANCE_PENDING",
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence_hash": null,
+      "evidence_captured_at": null,
+      "evidence_expires_at": null,
+      "notes": "Earlier qualification reported EPSG:3857 and 2025-05-08 edit date; feature count and complete dictionary not established."
+    }
+  ]
+}

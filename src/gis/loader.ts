@@ -1,0 +1,4 @@
+import{authorizeOperation,type GisDataset,type GisOperation}from"./governance.js";
+export async function loadGisDataset<T>(d:GisDataset,op:"remote_visualization"|"local_download",fetcher:(url:string)=>Promise<T>):Promise<T>{const x=authorizeOperation(d,op);if(!x.allowed)throw new Error("GIS_OPERATION_BLOCKED:"+x.reason);const url=op==="remote_visualization"?d.service_url:d.source_url;if(!url)throw new Error("GIS_SOURCE_URL_MISSING");return fetcher(url);}
+export async function cacheGisDataset<T>(d:GisDataset,value:T,writer:(id:string,v:T)=>Promise<void>):Promise<void>{const x=authorizeOperation(d,"offline_caching");if(!x.allowed)throw new Error("GIS_OPERATION_BLOCKED:"+x.reason);await writer(d.dataset_id,value);}
+export function assertGisOperation(d:GisDataset,op:GisOperation):void{const x=authorizeOperation(d,op);if(!x.allowed)throw new Error("GIS_OPERATION_BLOCKED:"+x.reason);}
