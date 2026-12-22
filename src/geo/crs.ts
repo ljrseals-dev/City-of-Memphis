@@ -18,7 +18,7 @@ export const CRS: Record<CrsCode, CrsMetadata> = {
 // EPSG:2274 parameters. proj4js supplies the projection math; this definition does
 // not load NADCON/NTv2 grids. Datum accuracy is therefore limited to the library's
 // built-in NAD83/WGS84 operation and is not survey-grade.
-proj4.defs("EPSG:2274", "+proj=lcc +lat_1=36.4166666666667 +lat_2=35.25 +lat_0=34.6666666666667 +lon_0=-86 +x_0=600000 +y_0=0 +datum=NAD83 +units=us-ft +no_defs +type=crs");
+proj4.defs("EPSG:2274", "+proj=lcc +lat_1=36.4166666666667 +lat_2=35.25 +lat_0=34.3333333333333 +lon_0=-86 +x_0=600000 +y_0=0 +datum=NAD83 +units=us-ft +no_defs +type=crs");
 
 export type Coordinate = [number, number] | [number, number, number];
 export interface TransformOptions { source: CrsCode; target: CrsCode; }
