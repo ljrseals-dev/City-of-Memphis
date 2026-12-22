@@ -25,8 +25,7 @@
           "license_name",
           "permissions",
           "review_status",
-          "evidence_hash",
-          "approved_operations"
+          "evidence_hash"
         ],
         "properties": {
           "category": {
@@ -71,6 +70,23 @@
               "commercial_use",
               "derivative_use"
             ]
+          },
+          "approved_operations": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "remote_visualization",
+                "local_download",
+                "offline_caching",
+                "modification",
+                "derivative_generation",
+                "redistribution",
+                "public_distribution",
+                "commercial_distribution",
+                "commercial_use",
+                "derivative_use"
+              ]
+            }
           }
         }
       }
