@@ -18,10 +18,10 @@ export class SpatialGridIndex<T> {
         record.bounds.minX > record.bounds.maxX || record.bounds.minY > record.bounds.maxY) {
       throw new RangeError("Invalid feature identifier or bounds");
     }
-    if (this.records.has(record.id)) this.remove(record.id);
-    this.records.set(record.id, record);
     const [minX, minY, maxX, maxY] = this.cellRange(record.bounds);
     if ((maxX - minX + 1) * (maxY - minY + 1) > 4096) throw new RangeError("Feature spans too many index cells");
+    if (this.records.has(record.id)) this.remove(record.id);
+    this.records.set(record.id, record);
     for (let x = minX; x <= maxX; x++) for (let y = minY; y <= maxY; y++) {
       const key = this.key(x, y), cell = this.cells.get(key) ?? new Set<string>();
       cell.add(record.id); this.cells.set(key, cell);
