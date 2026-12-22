@@ -1,0 +1,1 @@
+{"schema_version":"1.0.0","approvals":[],"policy":"Approval requires dataset, named operations, reviewer, timestamp, evidence SHA-256 and evidence source. Registry presence never implies approval."}
