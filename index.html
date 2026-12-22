@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101d29" />
+    <meta name="description" content="Explore a stylized, bicycle-first 3D Memphis. Ride the riverfront, discover the city, and record your route." />
+    <title>Memphis Bike City</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="city-canvas" aria-label="Interactive 3D Memphis cycling city"></canvas>
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Memphis Bike City home"><span class="brand-mark">M</span><span>MEMPHIS <b>BIKE CITY</b></span></a>
+        <div class="top-meta"><span class="live-dot"></span> CITY RIDE <span class="meta-divider">/</span> TENNESSEE</div>
+      </header>
+      <section class="intro panel">
+        <p class="eyebrow">THE RIVER CITY, YOUR WAY</p>
+        <h1>Find your<br/><em>own rhythm.</em></h1>
+        <p class="intro-copy">A bicycle-first 3D playground inspired by Memphis, Tennessee.</p>
+        <div class="location-tag"><span>⌖</span> MISSISSIPPI RIVERFRONT</div>
+      </section>
+      <aside class="ride-panel panel">
+        <div class="panel-head"><span class="eyebrow">YOUR RIDE</span><span class="ride-status"><i></i> READY</span></div>
+        <div class="speed"><strong id="speed">0</strong><span>MPH</span></div>
+        <div class="ride-stats"><div><b id="distance">0.00</b><small>MILES</small></div><div><b id="heading">N</b><small>HEADING</small></div></div>
+        <div class="ride-divider"></div>
+        <p class="control-title">RIDE CONTROLS</p>
+        <div class="control-row"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>Move / steer</span></div>
+        <div class="control-row"><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd><span>Alternate controls</span></div>
+        <div class="control-row"><kbd>SHIFT</kbd><span>Brake</span></div>
+        <div class="ride-actions"><button id="reset-ride" class="quiet-button">RESET RIDE</button><button id="record" class="record-button"><span></span> RECORD</button></div>
+        <p id="record-note" class="record-note">Capture your ride as a WebM video.</p>
+      </aside>
+      <footer class="footer"><span>BUILT FOR THE LOVE OF THE RIDE</span><span>MEMPHIS, TN <b>·</b> USA</span></footer>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
